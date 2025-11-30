@@ -1,0 +1,36 @@
+<!-- dialog_editar.xml -->
+<!-- Praticamente o mesmo conteúdo de fragment_cadastro, apenas refeito em um layout separado -->
+<LinearLayout xmlns:android="schemas.android.com"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/edit_dialog_descricao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Descrição da Tarefa" />
+
+    <EditText
+        android:id="@+id/edit_dialog_responsavel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Responsável"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/text_dialog_porcentagem_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Progresso: 0%"
+        android:layout_marginTop="8dp"/>
+
+    <SeekBar
+        android:id="@+id/seek_dialog_porcentagem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>

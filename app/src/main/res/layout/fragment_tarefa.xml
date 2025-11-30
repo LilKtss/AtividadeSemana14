@@ -1,0 +1,45 @@
+<!-- item_tarefa.xml -->
+<androidx.cardview.widget.CardView xmlns:android="schemas.android.com"
+    xmlns:app="schemas.android.com"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/text_item_descricao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:text="Descrição da Tarefa" />
+
+        <TextView
+            android:id="@+id/text_item_responsavel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Responsável: Fulano" />
+
+        <TextView
+            android:id="@+id/text_item_porcentagem_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%" />
+
+        <ProgressBar
+            android:id="@+id/progress_item_tarefa"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

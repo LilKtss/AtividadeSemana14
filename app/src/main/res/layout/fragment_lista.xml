@@ -1,0 +1,7 @@
+<!-- fragment_lista.xml -->
+<androidx.recyclerview.widget.RecyclerView xmlns:android="schemas.android.com"
+    xmlns:tools="schemas.android.com"
+    android:id="@+id/recycler_tarefas"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ListaFragment" />
